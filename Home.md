@@ -16,7 +16,7 @@ The data module binds the database to the other modules over the IMB network. It
 - [JSON request format](https://github.com/ecodistrict/DesignModule/blob/master/jsonrequests.md)
 - [dynamic query format](https://github.com/ecodistrict/DesignModule/blob/master/dynamicqueries.md)
 
-For debugging data module requests a [debugger]("https://github.com/ecodistrict/DesignModule/blob/master/EcoDistrictDebugger/Win32/Debug/EcodistrictDebugger.exe") is created to show all messages over the IMB framework related to the Ecodistrict project. It is a Windows executable without any dependencies that connects to the default server and logs in a console windows and in a file all JSON string IMB messages on the relevant channels.
+For debugging data module requests a [debugger]("https://github.com/ecodistrict/DesignModule/raw/master/EcoDistrictDebugger/Win32/Debug/EcodistrictDebugger.exe") is created to show all messages over the IMB framework related to the Ecodistrict project. It is a Windows executable without any dependencies that connects to the default server and logs in a console windows and in a file all JSON string IMB messages on the relevant channels.
 
 
 ## Design module
