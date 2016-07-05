@@ -12,11 +12,10 @@ They are combined because of similarities in heavy use of the database and case/
 
 The data module binds the database to the other modules over the IMB network. It also handles the case/variant management in the database, controlled by the dashboard. The second function is data retrieval/updating. For that a dynamic set of queries are executed per request to form a JSON reply with the requested data.
 
-
 - [JSON request format](https://github.com/ecodistrict/DesignModule/blob/master/jsonrequests.md)
 - [dynamic query format](https://github.com/ecodistrict/DesignModule/blob/master/dynamicqueries.md)
 
-For debugging data module requests a [debugger](https://github.com/ecodistrict/DesignModule/raw/master/EcoDistrictDebugger/Win32/Debug/EcodistrictDebugger.exe) is created to show all messages over the IMB framework related to the Ecodistrict project. It is a Windows executable without any dependencies that connects to the default server and logs in a console windows and in a file all JSON string IMB messages on the relevant channels.
+For debugging data module requests a [debugger](https://github.com/ecodistrict/DesignModule/raw/master/EcoDistrictDebugger/Win32/Debug/EcodistrictDebugger.exe) is created to show all messages over the IMB framework related to this module. It is a Windows executable without any dependencies that connects to the default server and logs, both in a console and a file, all JSON string IMB messages on the relevant channels.
 
 
 ## Design module
