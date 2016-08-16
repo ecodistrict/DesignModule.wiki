@@ -29,15 +29,10 @@ To change underlying data for the selected case/variant choose the apply button 
 
 # Other viewing options
 
-On the left side of the interface of the design module there are more options to view underlying data.
+On the left side of the interface of the design module there are more options to view underlying data: the base layer can be changed to grayscale/street/satellite. There are also options to show basic objects like buildings, water, trees etc. These layers contain the objects that can be selected and manipulated by applying measures to them.
 
-Aan de linker kant bevinden zich meer opties om data weer te geven: de basis laag/onderlaag kan aangepast worden: grayscale/street/satellite. Ook kunnen hier alle beschikbare objecten in de database worden weergegeven zoals gebouwen, water, bomen etc. Dit zijn ook de objecten die geselecteerd kunnen worden voor de maatregelen.
-Daaronder kunnen domeinen waar interesse voor is aan of uit gezet worden. Deze selectie werkt als een filter en bepaald de details per domein die onder de knop daaronder weergegeven worden.  In die detail previews kunnen informatielagen aan en uit worden gezet op de kaart.
+Below the layers there is an icon to select domains of interest which can be switched on or off. The selection acts as a filter for the details per domain shown under the icon below the domains.
 
-Het groene connectie symbool in de linker bovenhoek kan rood worden als de verbinding met de server wegvalt. Door hier op te klikken wordt geprobeerd opnieuw  te verbinden. 
+The details icon shows previews of the information layers, graphs and kpis to be shown on or over the map by selecting them.
 
-
-Uiteindelijk moet er een handleiding komen in de wiki bij het ecodistrict project: https://github.com/ecodistrict/DesignModule/wiki
-
-Om varianten te bekijken klik je in het dashboard op de menu optie “Develop alternatives” waarbij elke variant een knop “Open design module” heeft..
-
+The green or red connection icon in the upper left corner shows the state of the connection to the back-end service. The connection can be severed or re-established by clicking the icon.
