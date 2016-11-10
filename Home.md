@@ -2,12 +2,22 @@
 
 The design module now consists of 2 modules
 
+- [design module](#designmodule)
+	- [User manual](https://github.com/ecodistrict/DesignModule/wiki/Design%20supporting%20module.pdf)
+	- [Technical structure](https://github.com/ecodistrict/DesignModule/blob/master/README.md)
 - [data module](#datamodule)
 	- [event names](#eventnames)
-- [design module](#designmodule)
 
 They are combined because of similarities in heavy use of the database and case/variant management.  
 
+## Design module <a name="designmodule"></a>
+
+The design module consists of 4 parts that work together to visualize geo information in a case and its variants. It can also be used to show graphs of district wide data.
+
+[Technical structure](https://github.com/ecodistrict/DesignModule/blob/master/README.md)
+
+The part the user interacts with is the [web client](https://github.com/ecodistrict/DesignModule/wiki/WebClient).
+There is a [user manual](https://github.com/ecodistrict/DesignModule/wiki/Design%20supporting%20module.pdf) for the web client part.
 
 ## Data module <a name="datamodule"></a>
 
@@ -33,12 +43,3 @@ The IMB client has a property privateEventName that you can subscribe to like
 Notice the last parameter is “false” because the event name is already prefixed.
 
 Pass privateEvent.eventName to the "eventId" property of your getData request and the answer will be send to your private event.
-
-
-## Design module <a name="designmodule"></a>
-
-The design module consists of 4 parts that work together to visualize geo information in a case and its variants. It can also be used to show graphs of district wide data.
-
-[Technical structure](https://github.com/ecodistrict/DesignModule/blob/master/README.md)
-
-The part the user interacts with is the [web client](https://github.com/ecodistrict/DesignModule/wiki/WebClient).

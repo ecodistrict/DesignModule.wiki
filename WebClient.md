@@ -11,6 +11,8 @@ All information is organised in domains and previews of layers and graphs can be
 
 From the dashboard, open the menu item "as is". In that screen there is a button "open design module". This starts the design module web application for the selected case. The browser window that opens should resemble the picture below. 
 
+There is a separate [User manual](https://github.com/ecodistrict/DesignModule/wiki/Design%20supporting%20module.pdf) for the design module web client available.
+
  
 ![](frontend.png)
  
