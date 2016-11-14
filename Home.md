@@ -5,6 +5,8 @@ The design module now consists of 2 modules
 - [design module](#designmodule)
 	- [User manual](https://github.com/ecodistrict/DesignModule/wiki/Design%20supporting%20module.pdf)
 	- [Technical structure](https://github.com/ecodistrict/DesignModule/blob/master/README.md)
+	- [Database tables for design module configuration](https://github.com/ecodistrict/DesignModule/wiki/TABLES.MD)
+
 - [data module](#datamodule)
 	- [event names](#eventnames)
 
