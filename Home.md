@@ -7,7 +7,7 @@ The design module now consists of 2 modules
 	- [Technical structure](https://github.com/ecodistrict/DesignModule/blob/master/README.md)
 	- [Database tables for design module configuration](https://github.com/ecodistrict/DesignModule/wiki/TABLES.md)
 
-- [data up/download option (within design module)](https://github.com/ecodistrict/DesignModule/wiki/Uploader-option.md)
+- [data up/download option (within design module)](https://github.com/ecodistrict/DesignModule/wiki/Up-down-loader-option-in-the-Design-module)
 
 - [data module](#datamodule)
 	- [event names](#eventnames)
