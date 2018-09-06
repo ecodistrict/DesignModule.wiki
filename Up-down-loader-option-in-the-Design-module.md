@@ -17,7 +17,7 @@ There are 2 types of legends that can be derived from given palettes. The palett
 * Discrete legend: discrete steps or levels with specified colors.
 * Ramp color legend: gradients between values.
 
-`
+
 	Definition of a legend in JSON
 
 	color = [<red>, <green>, <blue>, <alpha>] | "#<rr><bb><gg><aa>" | "#<r><b><g><a>" | "#<rr><bb><gg>" | "#<r><b><g>"
@@ -64,7 +64,7 @@ There are 2 types of legends that can be derived from given palettes. The palett
 		"entries": [<rampEntry>[,<rampEntry>]]
 	}
 
-`
+
 
 ### Field types and names
 
