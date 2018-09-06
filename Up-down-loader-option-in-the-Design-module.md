@@ -17,7 +17,8 @@ There are 2 types of legends that can be derived from given palettes. The palett
 * Discrete legend: discrete steps or levels with specified colors.
 * Ramp color legend: gradients between values.
 
-`color = [<red>, <green>, <blue>, <alpha>] | "#<rr><bb><gg><aa>" | "#<r><b><g><a>" | "#<rr><bb><gg>" | "#<r><b><g>"
+`
+color = [<red>, <green>, <blue>, <alpha>] | "#<rr><bb><gg><aa>" | "#<r><b><g><a>" | "#<rr><bb><gg>" | "#<r><b><g>"
 	where red, green, blue are [0..255], alpha is [0.0..1.0] (default=1.0=opaque)
 
 geoColor = { 
