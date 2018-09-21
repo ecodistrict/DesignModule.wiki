@@ -12,6 +12,73 @@ The data fields in a shape file are limited to 10 characters. Because the field 
 ### Excel files
 Downloaded Excel files contain all fields available in the table that have known types. The first row of the Excel file will contain field names and type to help parse the data to import into the database. Special codes are used to remove fields and/or rows from the data. The file type is called Excel because it is in an export format of Excel. The format is the text-export from Excel with a tab character as a field delimiter. Excel can directly open, save and work with this format. Floating point numbers should be exported in the US format: a dot as decimal separator, it can be in normal x.xxxx format or in scientific format x.xxe+xx. 
 
+### Field types and names <a name="FieldTypesAndNames"></a>
+
+| Type | Description |
+| --- | --- |
+| int | Integer types can hold whole numbers such as 123 and −56. |
+| float | Floating point data types are used to represent numbers with a fractional part. |
+| String | String type is used to represent textual data. |
+| boolean | Boolean represents a logical entity and can have two values: `true`, and `false`. |
+| GUIDs | GUIDs are large, enormous numbers that are nearly guaranteed to be unique. |
+| timeStamps | The timeStamps data type is used for values that contain both date and time parts. |
+| geometry | The geometry type represents data in JSON format. |
+
+
+### Uploading files
+
+To upload a file, hover on the upload/download control button present at the bottom-left of the screen (Collapsed state). 
+
+When the mouse is hovered upon the control button, the complete upload/download control is displayed (Expanded State). 
+
+<table class="temperatureViewStates">
+<tr><td><img src="images/uploadDownloadCollapsed_1.PNG" alt="Collapsed state"/></td>
+    <td><img src="images/uploadDownloadExpanded_1.PNG" alt="Expanded state"/></td></tr>
+<tr align="center"><td>Collapsed state</td><td>Expanded State</td></tr>
+</table>
+
+There are two ways to upload a file:
+* Drag and drop a file over the upload/download control.
+* Click on the `Choose Files` button in the upload/download control.
+	* On clicking on the `Choose Files` button, a dialogue box is displayed for the user to select the file(s) for uploading. 
+
+	![upload/download choose file dialogue](images/uploadDownloadChooseFileDialogue_1.PNG) 
+
+The name of the file to be uploaded should follow the following set of rules:
+* Completely in lowercase.
+* No spaces allowed.
+* No special characters allowed. 
+
+The field names of the data entries in the `shapefiles` should follow the following set of rules:
+* Completely in lowercase.
+* No spaces allowed.
+* No special characters other than underscore ( _ ) are allowed.
+
+
+#### Shape files
+
+* To upload the `shapefiles`, compress (ZIP) the collection of files (.shp, .shx, .dbf, etc) and then use the compressed (.zip) file for uploading.
+* A projection file (.prj) can also be added to the collection of files while compressing.
+* On successfully uploading the file, the filename is used as the table name in the database.
+	* If a table with the provided filename does not exist, a new table is created.
+	* If a table with the provided filename exists, the data from the uploaded files is inserted into the table.
+		* MORE INFORMATION NEEDED HERE
+* Next, the primary key for the table needs to be defined (preferably a field containing integer values).
+	* If a field name in the uploaded file is - `ID`, this field will be considered as the primary key in the database table.
+	* If no such fields are found, then any field name containing the substring - `ID` will be considered as the primary key. 
+	* If neither of the above cases are true, the first field will be considered as the primary key.
+
+#### Excel file
+
+* To use an excel file for uploading the data, following set of rules need to be followed while creating the file:
+	* There should be no empty cells in between.
+	* The first line should contain the following information - `<FieldName>:<Type>`.
+		* `<FieldName>` - This represents the column name.
+		* `<Type>` - This can be set to any of the [supported types](#FieldTypesAndNames).
+	* Geometry data should always be in the latitude & longitude format.
+
+
+
 ### Color palettes
 There are 2 types of legends that can be derived from given palettes. The palette is defined in JSON, with some extra information a legend can automatically be derived from this.
 * Discrete legend: discrete steps or levels with specified colors.
@@ -20,51 +87,52 @@ There are 2 types of legends that can be derived from given palettes. The palett
 
 Definition of a legend in JSON
 
-`	color = [<red>, <green>, <blue>, <alpha>] | "#<rr><bb><gg><aa>" | "#<r><b><g><a>" | "#<rr><bb><gg>" | "#<r><b><g>"`
-		`where red, green, blue are [0..255], alpha is [0.0..1.0] (default=1.0=opaque)`
+```json
+    color = [<red>, <green>, <blue>, <alpha>] | "#<rr><bb><gg><aa>" | "#<r><b><g><a>" | "#<rr><bb><gg>" | "#<r><b><g>"
+```
+Where red, green, blue are [0..255], alpha is [0.0..1.0] (default=1.0=opaque)
 
-	`geoColor = { `
-		`"fill": <color>(default=[0, 0, 0, 255]),`
-		`"outline": <color>(default=[0, 0, 0, 0]),`
-		`"fill2": <color>(default=[0, 0, 0, 0])`
-	`}`
+```json
+	geoColor = { 
+		"fill": <color>(default=[0, 0, 0, 255]),
+		"outline": <color>(default=[0, 0, 0, 0]),
+		"fill2": <color>(default=[0, 0, 0, 0])
+	}
 
-	`legend common: {`
-		`"type": "discrete"(default)|"ramp",`
-		`"description": <string>,`
-		`"entries": []`
-	`}`
+	legend common: {
+		"type": "discrete"(default)|"ramp",
+		"description": <string>,
+		"entries": []
+	}
 
-	`discreteEntry: {`
-		`"color": <geoColor>,`
-		`"minValue": <double>,`
-		`"maxValue": <double> (default=<minValue>+1), `
-		`"description": <string>(default="")`
-	`}`
+	discreteEntry: {
+		"color": <geoColor>,
+		"minValue": <double>,
+		"maxValue": <double> (default=<minValue>+1), 
+		"description": <string>(default="")
+	}
 
-	`discrete: {`
-		`"orientationVertical": true(default)|false`
-		`"noDataColor": <geoColor>(default={fill: [0, 0, 0, 255]})`
-		`"entries": [<discreteEntry>[,<discreteEntry>]]`
-	`}`
+	discrete: {
+		"orientationVertical": true(default)|false
+		"noDataColor": <geoColor>(default={fill: [0, 0, 0, 255]})
+		"entries": [<discreteEntry>[,<discreteEntry>]]
+	}
 
-	`rampEntry: {`
-		`"color": <color>,`
-		`"value": <double>,`
-		`"description": <string>(default=<value-as-string>`
-	`}`
+	rampEntry: {
+		"color": <color>,
+		"value": <double>,
+		"description": <string>(default=<value-as-string>
+	}
 
-	`ramp: {`
-		`"lowerDataColor": <color>(default=[0, 0, 0, 255]), color used when value is lower then lowest defined range`
-		`"noDataColor": <color>(default=[0, 0, 0, 255]), color used when value is NaN or null`
-		`"higherDataColor": <color>(default=[0, 0, 0, 255]), color used when value is higher then lowest defined range`
-		`"width": <int>(default=300),`
-		`"logScale": false(default)| true,`
-		`"tickFontSize": <int>(default=11),`
-		`"entries": [<rampEntry>[,<rampEntry>]]`
-	`}`
+	ramp: {
+		"lowerDataColor": <color>(default=[0, 0, 0, 255]), color used when value is lower then lowest defined range
+		"noDataColor": <color>(default=[0, 0, 0, 255]), color used when value is NaN or null
+		"higherDataColor": <color>(default=[0, 0, 0, 255]), color used when value is higher then lowest defined range
+		"width": <int>(default=300),
+		"logScale": false(default)| true,
+		"tickFontSize": <int>(default=11),
+		"entries": [<rampEntry>[,<rampEntry>]]
+	}
+```
 
-
-
-### Field types and names
 
