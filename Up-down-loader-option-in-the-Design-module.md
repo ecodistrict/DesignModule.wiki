@@ -48,6 +48,7 @@ There are two ways to upload a file:
 	![upload/download choose file dialogue](images/uploadDownloadChooseFileDialogue_1.PNG) 
 
 The name of the file to be uploaded should follow the following set of rules:
+* Simple and explaining the type of data
 * Completely in lowercase.
 * No spaces allowed.
 * No special characters allowed. 
@@ -84,6 +85,18 @@ Next, the primary key for the table needs to be defined (preferably a field cont
 * If a field name in the uploaded file is - `ID`, this field will be considered as the primary key in the database table.
 * If no such fields are found, then any field name containing the substring - `ID` will be considered as the primary key. 
 * If neither of the above cases are true, the first field will be considered as the primary key.
+
+### Downloading files
+
+On hovering over the upload/download control, we see the expanded control. 
+
+In here we see a download section with a list of files available for download. 
+
+![upload/download Expanded](images/uploadDownloadExpanded_1.PNG) 
+
+We can either download a shapefile or a text file (excel sheet). 
+
+To download, click on either - 'shape' or 'text', to start the download process.
 
 ### Color palettes
 There are 2 types of legends that can be derived from given palettes. The palette is defined in JSON, with some extra information a legend can automatically be derived from this.
