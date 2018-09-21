@@ -16,13 +16,14 @@ Downloaded Excel files contain all fields available in the table that have known
 
 | Type | Description |
 | --- | --- |
-| int | Integer types can hold whole numbers such as 123 and −56. |
+| integer | Integer types can hold whole numbers such as 123 and −56. |
 | float | Floating point data types are used to represent numbers with a fractional part. |
-| String | String type is used to represent textual data. |
+| text | Text type is used to represent textual data. |
 | boolean | Boolean represents a logical entity and can have two values: `true`, and `false`. |
-| GUIDs | GUIDs are large, enormous numbers that are nearly guaranteed to be unique. |
-| timeStamps | The timeStamps data type is used for values that contain both date and time parts. |
+| guid/uuid | GUIDs are large, enormous numbers that are nearly guaranteed to be unique. |
+| timestamp | The timeStamps data type is used for values that contain both date and time parts. |
 | geometry | The geometry type represents data in JSON format. |
+| money | Used for currency. |
 
 
 ### Uploading files
@@ -38,7 +39,9 @@ When the mouse is hovered upon the control button, the complete upload/download 
 </table>
 
 There are two ways to upload a file:
-* Drag and drop a file over the upload/download control.
+* Drag and drop a file over the upload/download control. 
+
+	![upload/download drag drop file](images/uploadDownloadDragDrop.PNG) 
 * Click on the `Choose Files` button in the upload/download control.
 	* On clicking on the `Choose Files` button, a dialogue box is displayed for the user to select the file(s) for uploading. 
 
@@ -49,7 +52,7 @@ The name of the file to be uploaded should follow the following set of rules:
 * No spaces allowed.
 * No special characters allowed. 
 
-The field names of the data entries in the `shapefiles` should follow the following set of rules:
+The field names of the data entries in the file to be uploaded should follow the following set of rules:
 * Completely in lowercase.
 * No spaces allowed.
 * No special characters other than underscore ( _ ) are allowed.
@@ -63,8 +66,9 @@ The field names of the data entries in the `shapefiles` should follow the follow
 #### Excel file
 
 * To use an excel file for uploading the data, following set of rules need to be followed while creating the file:
+	* There should be no empty rows.
 	* There should be no empty cells in between.
-	* The first line should contain the following information - `<FieldName>:<Type>`.
+	* The first line should contain the following column header information - `<FieldName>:<Type>`.
 		* `<FieldName>` - This represents the column name.
 		* `<Type>` - This can be set to any of the [supported types](#FieldTypesAndNames).
 	* Geometry data should always be in the latitude & longitude format.
@@ -72,7 +76,9 @@ The field names of the data entries in the `shapefiles` should follow the follow
 On successfully uploading the file (shapefiles  or excel), the filename is used as the table name in the database.
 * If a table with the provided filename does not exist, a new table is created.
 * If a table with the provided filename exists, the data from the uploaded files is inserted into the table.
-	* MORE INFORMATION NEEDED HERE
+	* For an existing table, if the uploaded file contains rows with row-ids that exist in the original table, the new values are overwritten over the old row values.
+	* For an existing table, if the uploaded file contains new rows (rows with IDs not existing in the original table), the new rows are appended to the table.
+	* For an existing table, if the uploaded file contains new columns, the new columns are added to the table.
 
 Next, the primary key for the table needs to be defined (preferably a field containing integer values).
 * If a field name in the uploaded file is - `ID`, this field will be considered as the primary key in the database table.
