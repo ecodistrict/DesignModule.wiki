@@ -92,7 +92,7 @@ Definition of a legend in JSON
 ```
 Where red, green, blue are [0..255], alpha is [0.0..1.0] (default=1.0=opaque)
 
-```json
+```
 	geoColor = { 
 		"fill": <color>(default=[0, 0, 0, 255]),
 		"outline": <color>(default=[0, 0, 0, 0]),
