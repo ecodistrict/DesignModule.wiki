@@ -59,14 +59,6 @@ The field names of the data entries in the `shapefiles` should follow the follow
 
 * To upload the `shapefiles`, compress (ZIP) the collection of files (.shp, .shx, .dbf, etc) and then use the compressed (.zip) file for uploading.
 * A projection file (.prj) can also be added to the collection of files while compressing.
-* On successfully uploading the file, the filename is used as the table name in the database.
-	* If a table with the provided filename does not exist, a new table is created.
-	* If a table with the provided filename exists, the data from the uploaded files is inserted into the table.
-		* MORE INFORMATION NEEDED HERE
-* Next, the primary key for the table needs to be defined (preferably a field containing integer values).
-	* If a field name in the uploaded file is - `ID`, this field will be considered as the primary key in the database table.
-	* If no such fields are found, then any field name containing the substring - `ID` will be considered as the primary key. 
-	* If neither of the above cases are true, the first field will be considered as the primary key.
 
 #### Excel file
 
@@ -76,8 +68,16 @@ The field names of the data entries in the `shapefiles` should follow the follow
 		* `<FieldName>` - This represents the column name.
 		* `<Type>` - This can be set to any of the [supported types](#FieldTypesAndNames).
 	* Geometry data should always be in the latitude & longitude format.
+ 
+On successfully uploading the file (shapefiles  or excel), the filename is used as the table name in the database.
+* If a table with the provided filename does not exist, a new table is created.
+* If a table with the provided filename exists, the data from the uploaded files is inserted into the table.
+	* MORE INFORMATION NEEDED HERE
 
-
+Next, the primary key for the table needs to be defined (preferably a field containing integer values).
+* If a field name in the uploaded file is - `ID`, this field will be considered as the primary key in the database table.
+* If no such fields are found, then any field name containing the substring - `ID` will be considered as the primary key. 
+* If neither of the above cases are true, the first field will be considered as the primary key.
 
 ### Color palettes
 There are 2 types of legends that can be derived from given palettes. The palette is defined in JSON, with some extra information a legend can automatically be derived from this.
@@ -87,12 +87,12 @@ There are 2 types of legends that can be derived from given palettes. The palett
 
 Definition of a legend in JSON
 
-```json
+```
     color = [<red>, <green>, <blue>, <alpha>] | "#<rr><bb><gg><aa>" | "#<r><b><g><a>" | "#<rr><bb><gg>" | "#<r><b><g>"
 ```
 Where red, green, blue are [0..255], alpha is [0.0..1.0] (default=1.0=opaque)
 
-```json
+```
 	geoColor = { 
 		"fill": <color>(default=[0, 0, 0, 255]),
 		"outline": <color>(default=[0, 0, 0, 0]),
