@@ -1,5 +1,6 @@
 The up/down-loader option adds methods to upload and download data to and from the design module layers.
-There are 2 formats supported: shape and excel files.
+There are 2 formats supported: shape and Text/Excel files.
+An extra option id added to control the visualisation through the up/down-load of layer files.
 
 ### Shape files
 Shape files are supported with 3 geometries: dots, lines and polygons. 
@@ -9,7 +10,7 @@ Shape files are supported with 3 geometries: dots, lines and polygons.
 
 The data fields in a shape file are limited to 10 characters. Because the field names are used to create or link to data fields of the table in the ecodistrict database it is important when using shape files in uploading data to initially create the fields with short names no longer then 10 characters. If longer names are used, downloaded shapes with fields trimmed to 10 characters cannot be uploaded again because of the mismatch in field names.
 
-### Excel files
+### Text/Excel files
 Downloaded Excel files contain all fields available in the table that have known types. The first row of the Excel file will contain field names and type to help parse the data to import into the database. Special codes are used to remove fields and/or rows from the data. The file type is called Excel because it is in an export format of Excel. The format is the text-export from Excel with a tab character as a field delimiter. Excel can directly open, save and work with this format. Floating point numbers should be exported in the US format: a dot as decimal separator, it can be in normal x.xxxx format or in scientific format x.xxe+xx. 
 
 ### Field types and names <a name="FieldTypesAndNames"></a>
