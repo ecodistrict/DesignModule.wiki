@@ -121,11 +121,11 @@ On hovering over the upload/download control, we see the expanded control.
 
 In here we see a download section with a list of files available for download. 
 
-![upload/download Expanded](images/uploadDownloadExpanded_1.PNG) 
+![upload/download Expanded](images/uploadDownloadExpanded_2.PNG) 
 
 We can either download a shapefile or a text file (excel sheet).<br/>
 
-// AB:  We can either download a shapefile ,text file (excel sheet) or a JSON file with "layers" header.
+
 
 To download, click on either //anyone - 'shape' , 'text' or 'layer' to start the download process.
 
@@ -143,46 +143,49 @@ Definition of a legend in JSON
 Where red, green, blue are [0..255], alpha is [0.0..1.0] (default=1.0=opaque)
 
 ```
-	geoColor = { 
-		"fill": <color>(default=[0, 0, 0, 255]),
-		"outline": <color>(default=[0, 0, 0, 0]),
-		"fill2": <color>(default=[0, 0, 0, 0])
-	}
-
-	legend common: {
-		"type": "discrete"(default)|"ramp",
-		"description": <string>,
-		"entries": []
-	}
-
-	discreteEntry: {
-		"color": <geoColor>,
-		"minValue": <double>,
-		"maxValue": <double> (default=<minValue>+1), 
-		"description": <string>(default="")
-	}
-
-	discrete: {
-		"orientationVertical": true(default)|false
-		"noDataColor": <geoColor>(default={fill: [0, 0, 0, 255]})
-		"entries": [<discreteEntry>[,<discreteEntry>]]
-	}
-
-	rampEntry: {
-		"color": <color>,
-		"value": <double>,
-		"description": <string>(default=<value-as-string>
-	}
-
-	ramp: {
-		"lowerDataColor": <color>(default=[0, 0, 0, 255]), color used when value is lower then lowest defined range
-		"noDataColor": <color>(default=[0, 0, 0, 255]), color used when value is NaN or null
-		"higherDataColor": <color>(default=[0, 0, 0, 255]), color used when value is higher then lowest defined range
-		"width": <int>(default=300),
-		"logScale": false(default)| true,
-		"tickFontSize": <int>(default=11),
-		"entries": [<rampEntry>[,<rampEntry>]]
-	}
+	{
+	"layers":
+	[		
+		{
+			"sql":"",
+			"description":"trialnew code",
+			"domain":"domain",
+			"id":"trialnew_code",
+			"palettejson":
+			{
+				"entries":
+				[					
+					{
+						"value":6101,
+						"color":"#ffeeee",
+						"description":"low"
+					},					
+					{
+						"value":6101,
+						"color":"#ff0000",
+						"description":"high"
+					}
+				],
+				"lowerDataColor":"#ffeeee",
+				"description":"trialnew code",
+				"type":"ramp",
+				"higherDataColor":"#ff0000",
+				"noDataColor":"#000000"
+			},
+			"name":"code",
+			"basiclayer":0,
+			"legendjson":null,
+			"datafieldname":"code",
+			"statistics":
+			{
+				"max":6101,
+				"avg":6101,
+				"min":6101
+			},
+			"defaultload":0
+		}
+	]
+}
 ```
 
 
