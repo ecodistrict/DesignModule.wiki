@@ -108,6 +108,13 @@ Next, the primary key for the table needs to be defined (preferably a field cont
 * If no such fields are found, then any field name containing the substring - `ID` will be considered as the primary key. 
 * If neither of the above cases are true, the first field will be considered as the primary key.
 
+Only files with .Txt and .zip (only files with .shp extension inside the zip folder) are allowed to be uploaded. In case of files with other extensions, it will show en error log in the browser as shown below.<br/>
+<br/>
+
+
+![](images/ErrorLogMessage.PNG)
+
+
 ### Downloading files
 
 On hovering over the upload/download control, we see the expanded control. 
