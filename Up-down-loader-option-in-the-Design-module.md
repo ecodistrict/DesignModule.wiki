@@ -15,17 +15,17 @@ Shape files are supported with 3 geometries:  Dots, Lines and Polygons.
   <img src="images/Dots.PNG" alt="Dots" style="width:100%">
   <figcaption style="text-align:center">Fig.1 - The layer for Dots</figcaption>
 </figure>
-
+<br/>
 <figure>
   <img src="images/Lines.PNG" alt="Lines" style="width:100%">
   <figcaption style="text-align:center">Fig.1 - The layer for Lines</figcaption>
 </figure>
-
+<br/>
 <figure>
   <img src="images/Polygon.PNG" alt="Lines" style="width:100%">
   <figcaption style="text-align:center">Fig.1 - The layer for Polygons</figcaption>
 </figure>
-
+<br/>
 
 The data fields in a shape file are limited to 10 characters. Because the field names are used to create or link to data fields of the table in the ecodistrict database it is important when using shape files in uploading data to initially create the fields with short names no longer then 10 characters. If longer names are used, downloaded shapes with fields trimmed to 10 characters cannot be uploaded again because of the mismatch in field names.
 
