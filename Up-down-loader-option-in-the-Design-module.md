@@ -68,7 +68,7 @@ There are two ways to upload a file:
 * Click on the `Choose Files` button in the upload/download control.
 	* On clicking on the `Choose Files` button, a dialogue box is displayed for the user to select the file(s) for uploading. 
 
-	![upload/download choose file dialogue](images/uploadDownloadChooseFileDialogue_1.PNG) 
+	![upload/download choose file dialogue](images/uploadDownloadChooseFileDialogue_2.PNG) 
 
 The name of the file to be uploaded should follow the following set of rules:
 * Simple and explaining the type of data
