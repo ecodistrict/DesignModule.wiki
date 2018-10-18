@@ -1,12 +1,31 @@
 The up/down-loader option adds methods to upload and download data to and from the design module layers.
 There are 2 formats supported: shape and Text/Excel files.
+
+
 An extra option id added to control the visualisation through the up/down-load of layer files.
 
 ### Shape files
-Shape files are supported with 3 geometries: dots, lines and polygons. 
-* Dots are represented as circles that have a constant diameter, regardless of the zoom level of the map the circles are shown with the same dimensions and do not scale. The circles can have 2 colors: the outline and the fill can be determined via a color palette.
+Shape files are supported with 3 geometries:  Dots, Lines and Polygons. 
+* Dots are represented as circles that have a constant diameter, regardless of the zoom level of the map the circles are shown with the same dimensions and do not scale. The circles can have 2 colors: the outline and the fill. They can be determined via a color palette.
 * Lines can be made of multiple line segments. The coloring of the lines is determined via a color palette.
 * Polygons are build up by a closed line (the last point of the line is the same location as the starting point of the line). The closed line is drawn in the outline color defined by a color palette and filled with the fill color defined by that same color palette.
+
+
+<figure>
+  <img src="images/Dots.PNG" alt="Dots" style="width:100%">
+  <figcaption style="text-align:center">Fig.1 - The layer for Dots</figcaption>
+</figure>
+
+<figure>
+  <img src="images/Lines.PNG" alt="Lines" style="width:100%">
+  <figcaption style="text-align:center">Fig.1 - The layer for Lines</figcaption>
+</figure>
+
+<figure>
+  <img src="images/Polygon.PNG" alt="Lines" style="width:100%">
+  <figcaption style="text-align:center">Fig.1 - The layer for Polygons</figcaption>
+</figure>
+
 
 The data fields in a shape file are limited to 10 characters. Because the field names are used to create or link to data fields of the table in the ecodistrict database it is important when using shape files in uploading data to initially create the fields with short names no longer then 10 characters. If longer names are used, downloaded shapes with fields trimmed to 10 characters cannot be uploaded again because of the mismatch in field names.
 
@@ -39,6 +58,9 @@ When the mouse is hovered upon the control button, the complete upload/download 
 <tr align="center"><td>Collapsed state</td><td>Expanded State</td></tr>
 </table>
 
+
+
+//<AB:  Only files with the extension >
 There are two ways to upload a file:
 * Drag and drop a file over the upload/download control. 
 
@@ -66,7 +88,6 @@ The field names of the data entries in the file to be uploaded should follow the
 * A projection file (.prj) can also be added to the collection of files while compressing.
 
 #### Excel file
-
 * To use an excel file for uploading the data, following set of rules need to be followed while creating the file:
 	* There should be no empty rows.
 	* There should be no empty cells in between.
@@ -95,9 +116,11 @@ In here we see a download section with a list of files available for download.
 
 ![upload/download Expanded](images/uploadDownloadExpanded_1.PNG) 
 
-We can either download a shapefile or a text file (excel sheet). 
+We can either download a shapefile or a text file (excel sheet).<br/>
 
-To download, click on either - 'shape' or 'text', to start the download process.
+// AB:  We can either download a shapefile ,text file (excel sheet) or a JSON file with "layers" header.
+
+To download, click on either //anyone - 'shape' , 'text' or 'layer' to start the download process.
 
 ### Color palettes
 There are 2 types of legends that can be derived from given palettes. The palette is defined in JSON, with some extra information a legend can automatically be derived from this.
