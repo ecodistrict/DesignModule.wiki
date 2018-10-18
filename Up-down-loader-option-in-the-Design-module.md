@@ -60,7 +60,6 @@ When the mouse is hovered upon the control button, the complete upload/download 
 
 
 
-//<AB:  Only files with the extension >
 There are two ways to upload a file:
 * Drag and drop a file over the upload/download control. 
 
@@ -123,11 +122,8 @@ In here we see a download section with a list of files available for download.
 
 ![upload/download Expanded](images/uploadDownloadExpanded_2.PNG) 
 
-We can either download a shapefile or a text file (excel sheet).<br/>
-
-
-
-To download, click on either //anyone - 'shape' , 'text' or 'layer' to start the download process.
+We can either download a shapefile ,text file (excel sheet) or a JSON file with "layers" header.
+To download, click on 'shape' , 'text' or 'layer' to start the download process.
 
 ### Color palettes
 There are 2 types of legends that can be derived from given palettes. The palette is defined in JSON, with some extra information a legend can automatically be derived from this.
