@@ -54,7 +54,7 @@ When the mouse is hovered upon the control button, the complete upload/download 
 
 <table class="temperatureViewStates">
 <tr><td><img src="images/uploadDownloadCollapsed_1.PNG" alt="Collapsed state"/></td>
-    <td><img src="images/uploadDownloadChooseFileDialogue_3.PNG" alt="Expanded state"/></td></tr>
+    <td><img src="images/uploadDownloadChooseFileDialogue_4.PNG" alt="Expanded state"/></td></tr>
 <tr align="center"><td>Collapsed state</td><td>Expanded State</td></tr>
 </table>
 
