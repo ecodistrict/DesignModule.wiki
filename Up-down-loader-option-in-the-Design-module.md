@@ -53,7 +53,7 @@ To upload a file, hover on the upload/download control button present at the bot
 When the mouse is hovered upon the control button, the complete upload/download control is displayed (Expanded State). 
 
 <table class="temperatureViewStates">
-<tr><td><img src="images/uploadDownloadCollapsed_1.PNG" alt="Collapsed state"/></td>
+<tr><td><img src="images/uploadDownloadCollapsed_1.PNG" style="height=200" alt="Collapsed state"/></td>
     <td><img src="images/uploadDownloadChooseFileDialogue_New.PNG" alt="Expanded state"/></td></tr>
 <tr align="center"><td>Collapsed state</td><td>Expanded State</td></tr>
 </table>
