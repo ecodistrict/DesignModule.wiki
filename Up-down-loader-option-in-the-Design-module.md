@@ -11,7 +11,7 @@ Shape files are supported with 3 geometries:  Dots, Lines and Polygons.
 * Polygons are build up by a closed line (the last point of the line is the same location as the starting point of the line). The closed line is drawn in the outline color defined by a color palette and filled with the fill color defined by that same color palette.
 
 
-<figure style = "align:center">
+<figure>
   <img src="images/Dots.PNG" alt="Dots" style="width:100%" / >
   <figcaption style="text-align: center"><b>Fig.1 - The layer for Dots</b></figcaption>
 </figure>
