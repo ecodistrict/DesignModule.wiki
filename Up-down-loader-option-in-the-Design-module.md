@@ -13,17 +13,17 @@ Shape files are supported with 3 geometries:  Dots, Lines and Polygons.
 
 <figure>
   <img src="images/Dots.PNG" alt="Dots" style="width:100%">
-  <figcaption style="text-align:center">Fig.1 - The layer for Dots</figcaption>
+  <figcaption style="text-align:center"><b>Fig.1 - The layer for Dots</b></figcaption>
 </figure>
 <br/>
 <figure>
   <img src="images/Lines.PNG" alt="Lines" style="width:100%">
-  <figcaption style="text-align:center">Fig.1 - The layer for Lines</figcaption>
+  <figcaption style="text-align:center"><b>Fig.2 - The layer for Lines</b></figcaption>
 </figure>
 <br/>
 <figure>
   <img src="images/Polygon.PNG" alt="Lines" style="width:100%">
-  <figcaption style="text-align:center">Fig.1 - The layer for Polygons</figcaption>
+  <figcaption style="text-align:center"><b>Fig.3 - The layer for Polygons</b></figcaption>
 </figure>
 <br/>
 
