@@ -12,8 +12,8 @@ Shape files are supported with 3 geometries:  Dots, Lines and Polygons.
 
 
 <figure>
-  <img src="images/Dots.PNG" alt="Dots" style="width:100%" data-caption="Caption text." data-align="center"/ >
-  
+  <img src="images/Dots.PNG" alt="Dots" style="width:100%" / >
+  <figcaption style="text-align: center"><b>Fig.1 - The layer for Dots</b></figcaption>
 </figure>
 <br/>
 <br/>
