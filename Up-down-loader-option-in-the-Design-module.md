@@ -25,7 +25,7 @@ Shape files are supported with 3 geometries:  Dots, Lines and Polygons.
 <br/>
 <figure>
   <img src="images/Polygon.PNG" alt="Lines" style="width:100%">
-  <figcaption style="text-align: center"><b>Fig.3 - The layer for Polygons</b></figcaption>
+  <figcaption style="text-align: right"><b>Fig.3 - The layer for Polygons</b></figcaption>
 </figure>
 <br/>
 <br/>
